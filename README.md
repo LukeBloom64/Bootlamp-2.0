@@ -1,19 +1,34 @@
 # Bootlamp-2.0
 A Complete Rework of Bootlamp and It's integrity.
 
-Bootlamp is a lightweight command-line loader designed to run Windows Batch (.bat) files as an operating-system-like environment. Rather than functioning as a conventional application, Bootlamp provides a structured runtime layer that allows batch-based programs, utilities, and system interfaces to be organized and executed through a unified boot process.
+Beta instances will be shared directly from me ONLY if I know you.
 
-The project focuses on recreating the workflow and structure of a minimal operating system while remaining entirely within the Windows command-line environment. Bootlamp can initialize a controlled session, load configured batch components, provide basic system-style interfaces, and transition between different programs without requiring a traditional executable-based operating system.
+Alerts and errors you can get, and what they do.
 
-Bootlamp is intended primarily as an experimental project for exploring the capabilities of Windows Batch scripting, command-line interfaces, and software bootstrapping. Its modular design allows additional components and utilities to be added without modifying the core loader.
+[/] Console Alert (Not an error, Normal message)
 
-Features
-Batch-based bootloader and runtime environment
-Operating-system-style startup sequence
-Modular program loading
-Command-line interface
-Configurable startup components
-Lightweight and dependency-free operation
-Designed for experimentation and custom system environments
+[/] [ERROR] Error Alert (Error(s) explain what happened in the message.)
 
-Bootlamp is currently under development, and its architecture may change as additional functionality is introduced.
+[/] [BIOS ALERT] Bios Alert (Will only happen in severe cases, if you get this error, Please submit a bug report, as this should not happen reguraly.)
+
+[/] [OBSTRUCTION] This alert means something is denying Bootlamp from initializing whatever It's doing.
+
+[/] [ILLEGAL INSTRUCTION] This alert means that Bootlamp tried to instruct something but the instruction was not valid or legal, Always has to due with Memory issues.
+
+[/] [INVALID COMMAND] This alert means whatever you typed in to the command line was not a valid or readable command.
+
+[/] [NO DRIVE] This alert means that you don't have a drive connect, and can ONLY happen on the Portable version of Bootlamp.
+
+[/] [INVALID DATA] This alert means there is no data in the application you are attempting to run, Or the data for the application was removed from the drive (USB INCLUDED)
+
+[/] [UPDATE] This alert means whatever your running has an optional or required update, to update the application type "HELP" and then go to page 2.
+
+[/] [SHUTDOWN] This alert means the application you are running is closing, or your shutting down the machine.
+
+[/] [SETUP] This alert means you are in the setup for an application or you are in the setup for an update.
+
+[/] [BATTERY] This alert means your battery is low.
+
+[/] [DOWNGRADE] This alert means you are downgrading an application, or an update failed and is reverting to a previous point.
+
+[/] [FAILED] This alert means something failed, this alert message will have more information.
